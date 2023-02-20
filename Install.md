@@ -13,6 +13,8 @@ In case you're unfamiliar with Java, `SimOverlayNG-X.X.X.jar` is executable file
 
 Just double-click the JAR file and the application will start.
 
+> Due to limitation of JNI, app won't start if directory path contains non-Latin characters! (Working on fix)
+
 
 ## For Linux(-ish)
 
