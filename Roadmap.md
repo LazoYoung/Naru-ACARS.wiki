@@ -1,5 +1,5 @@
 # Roadmap
-> This project is no longer maintained.
+> This project is no longer maintained as it failed to bring public attention
 
 ### v1.1 (Q1 2023)
 - Overlay templates
