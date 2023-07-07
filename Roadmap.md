@@ -1,13 +1,12 @@
-# Roadmap
-> This project is no longer maintained as it failed to bring public attention
-
-### v1.1 (Q1 2023)
+### v2.0
 - Overlay templates
   - Platform display
   - Boarding pass
 
-### ~~v2.0 (Q2 2023)~~
-- ~~Landing rate widget~~
-- ~~Overlay template editor~~
-  - ~~Customizable text, html~~
-  - ~~Placeholders~~
+### v3.0
+- GUI renewal (replace Swing with JavaFX)
+- Landing rate widget
+- Custom overlays
+  - Template editor
+  - Text and HTML can be modified
+  - Placeholders can be used
