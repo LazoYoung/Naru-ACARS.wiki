@@ -1,4 +1,4 @@
-# Prerequisite
+## Prerequisite
 
 Ensure you have a simulator bridge installed.
 - [FSUIPC](http://www.fsuipc.com/) for MSFS, FSX, P3D
