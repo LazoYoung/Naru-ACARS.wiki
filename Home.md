@@ -1,5 +1,5 @@
 ## Documents
 
-- [How to install](https://github.com/LazoYoung/SimOverlayNG/wiki/Installation)
-- [How to use](https://github.com/LazoYoung/SimOverlayNG/wiki/HowToUse)
+- [Installation](https://github.com/LazoYoung/SimOverlayNG/wiki/Installation)
+- [Compatibility](https://github.com/LazoYoung/SimOverlayNG/wiki/Compatible-simulators)
 - [Roadmap](https://github.com/LazoYoung/SimOverlayNG/wiki/Roadmap)
