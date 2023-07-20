@@ -1,9 +1,13 @@
-### v2.0
+## v1.1
+- ACARS flight tracking for VA
+- Weather report
+
+## v1.2
 - Overlay templates
   - Platform display
   - Boarding pass
 
-### v3.0
+## v2.0
 - GUI renewal (replace Swing with JavaFX)
 - Landing rate widget
 - Custom overlays
