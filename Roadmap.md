@@ -1,6 +1,7 @@
 ## v1.1
 - ACARS flight tracking for VA
 - Weather report
+- Support remote access to the simulator
 
 ## v1.2
 - Overlay templates
