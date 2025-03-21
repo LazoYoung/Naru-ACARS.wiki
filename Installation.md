@@ -9,7 +9,7 @@ Check what simulators are compatible from [this page](https://github.com/LazoYou
 3. Program shortcut is available on your desktop.
 
 
-## For Linux-alike
+## For Linux
 > Headless environment without GUI is not compatible.
 
 1. Download [`SimOverlayNG.jar`](https://github.com/LazoYoung/SimOverlayNG/releases)
